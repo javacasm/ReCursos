@@ -49,6 +49,8 @@
 
 [Robotica con Lego Wedo](https://catedu.gitbooks.io/ensena-pensamiento-computacional-con-lego-wedo/content/)
 
+[Guía para preparar una primera actividad de programación y robótica](https://botstest.com/es/roadmaps/learn/teach-coding-robotics/)
+
 ## Realidad Virtual y Aumentada
 
 [Realidad Virtual y Aumentada (Junta de Andlucia) ](https://educacionadistancia.juntadeandalucia.es/profesorado/autoformacion/course/view.php?id=150&section=6)
